@@ -8,9 +8,9 @@ The application demonstrates full-stack development concepts including CRUD oper
 
 # Live Demo
 
-**Frontend:** https://your-frontend-url.vercel.app
+**Frontend:** https://task-tracker-kappa-ruddy.vercel.app
 
-**Backend:** https://your-backend-url.onrender.com
+**Backend:** https://task-tracker-e6jw.onrender.com
 
 ---
 
@@ -25,6 +25,7 @@ https://github.com/abhijatav77/Task-Tracker.git
 ## Frontend
 
 * React.js
+* Tailwindcss
 
 ## Backend
 
@@ -99,6 +100,7 @@ Task-Tracker/
 ├── backend/
 │   ├── models/
 │   ├── routes/
+│   ├── config/
 │   ├── server.js
 │   ├── package.json
 │   └── .env
